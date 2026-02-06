@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>My Valentine ❤️</title>
+
+<style>
+body{
+margin:0;
+font-family:Arial;
+background:pink;
+text-align:center;
+color:white;
+}
+
+.box{
+min-height:100vh;
+display:flex;
+flex-direction:column;
+justify-content:center;
+align-items:center;
+}
+
+button{
+padding:10px 20px;
+font-size:18px;
+border:none;
+border-radius:20px;
+background:white;
+color:red;
+}
+
+#msg{
+display:none;
+font-size:22px;
+margin-top:20px;
+}
+</style>
+</head>
+
+<body>
+
+<div class="box">
+
+<h1>Happy Valentine’s Day 💖</h1>
+
+<p>You are very special to me 😘</p>
+
+<button onclick="show()">Click Me ❤️</button>
+
+<div id="msg">
+Will you be my Valentine forever? 💕
+</div>
+
+</div>
+
+<script>
+function show(){
+document.getElementById("msg").style.display="block";
+}
+</script>
+
+</body>
+</html>
